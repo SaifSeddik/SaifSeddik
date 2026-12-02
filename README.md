@@ -1,7 +1,7 @@
 
 [![MasterHead](https://gifdb.com/images/high/coding-skills-loading-dk68v8z0hevjpuiv.gif)](https://github.com/SaifSeddik/SaifSeddik)
 <h1 align="center">Hi 👋, I'm Saif allah mohamed sayed</h1>
-<h3 align="center">• Student in Computer and Communication department with minor in Artificial intelligence.</h3>
+<h3 align="center">•  Computer and Communication Engineer with minor in Artificial intelligence.</h3>
 <img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/730703/screenshots/6581243/avento.gif">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=saifseddik&label=Profile%20views&color=0e75b6&style=flat" alt="saifseddik" /> </p>
 
